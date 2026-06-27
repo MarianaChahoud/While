@@ -1,0 +1,87 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #0d1117;
+    color: #c9d1d9;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+h1 { 
+    color: #ff7b72; 
+    margin-bottom: 30px; 
+    text-align: center;
+}
+
+.container {
+    width: 100%;
+    max-width: 600px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.card {
+    background-color: #161b22;
+    border: 1px solid #30363d;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+}
+
+h2 { 
+    margin-top: 0; 
+    color: #58a6ff; 
+    font-size: 1.2rem; 
+}
+
+.form-group {
+    margin-bottom: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+label { 
+    font-size: 0.9rem; 
+    color: #8b949e; 
+}
+
+input[type="number"] {
+    background-color: #0d1117;
+    border: 1px solid #30363d;
+    padding: 10px;
+    border-radius: 4px;
+    color: #fff;
+    font-size: 1rem;
+}
+
+button {
+    background-color: #8957e5;
+    color: #fff;
+    border: none;
+    padding: 10px 15px;
+    font-weight: bold;
+    font-size: 1rem;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background 0.2s;
+    width: 100%;
+}
+
+button:hover { 
+    background-color: #a371f7; 
+}
+
+.resultado {
+    margin-top: 15px;
+    padding: 15px;
+    background-color: #21262d;
+    border-left: 4px solid #ff7b72;
+    border-radius: 4px;
+    font-size: 1rem;
+    line-height: 1.6;
+    white-space: pre-line; /* Faz as quebras de linha funcionarem no HTML */
+}
